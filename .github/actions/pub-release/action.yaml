@@ -40,13 +40,13 @@ runs:
 
     - name: Extract package name from pubspec
       id: extract_package_name
-      uses: mikefarah/yq@master
+      uses: mikefarah/yq@c445872bc57a912fb752f753abb620fd249f8f09 # v4.55.1
       with:
         cmd: cat "${{ inputs.path }}/pubspec.yaml" | yq '.name'
 
     - name: Extract package version from pubspec
       id: extract_package_version
-      uses: mikefarah/yq@master
+      uses: mikefarah/yq@c445872bc57a912fb752f753abb620fd249f8f09 # v4.55.1
       with:
         cmd: cat "${{ inputs.path }}/pubspec.yaml" | yq '.version'
 
